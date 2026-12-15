@@ -1,0 +1,46 @@
+{
+  "title": "Fern Almanac",
+  "theme": "forest",
+  "sections": [
+    {
+      "type": "home",
+      "title": "Welcome",
+      "entries": [
+        {
+          "heading": "Fern Almanac",
+          "body": "An illustrated notebook from a fictional design studio."
+        }
+      ]
+    },
+    {
+      "type": "projects",
+      "title": "Projects",
+      "entries": [
+        {
+          "heading": "A field guide to fern shapes",
+          "body": "We collected sketches, grouped them by shape and bound them into a foldout booklet."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "title": "Field notes",
+      "entries": [
+        {
+          "heading": "Learning through observation",
+          "body": "A drawing exercise explored how outlines change with viewpoint."
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "title": "Contact",
+      "entries": [
+        {
+          "heading": "Studio correspondence",
+          "body": "Write to studio@example.org."
+        }
+      ]
+    }
+  ]
+}
