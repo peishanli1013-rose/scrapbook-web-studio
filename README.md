@@ -2,6 +2,8 @@
 
 An English-language skill and static website generator for illustrated notebook portfolios. Version 0.1.0 includes three fictional configurations, four section layouts and a paper-and-ring binding. Python 3.10+ is the only build dependency.
 
+![Petal & Post, the notebook generated from the fictional Rose example](examples/rose-preview.png)
+
 ```sh
 python scripts/build.py examples/rose.json dist
 python -m unittest discover -s tests -v
